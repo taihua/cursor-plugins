@@ -127,6 +127,7 @@ Claude Code 安裝的是 pstack 的「自動產生副本」（包含這份 READM
 | [`/poteto-help`](./skills/poteto-help/SKILL.md) | 你是 pstack 新手，或不確定該用哪個技能、劇本或原則。它會先搞清楚你想做什麼，回答那部分，再給你一段可以直接送出的提示詞。只有你親自輸入 `/poteto-help` 才會執行。 |
 | [`/in-your-own-words`](./skills/in-your-own-words/SKILL.md) | 你希望 agent 開始前，先用自己的話複述你的目標和問題。只有你親自輸入才會執行。 |
 | [`/sharpen`](./skills/sharpen/SKILL.md) | 送出前想讓提示詞「更深」而不是「更長」：頂尖專家會做哪些你沒要求的事、他們會從什麼原始材料開始、用什麼方法和工具、以及有什麼外部檢查能證明結果正確。它交回改寫後的提示詞：凡是能靠實驗決定的選擇，都請 agent 先做原型（prototype）來決定；產品方向和個人偏好的選擇則留給你。它**不會**去做任務本身。只有你親自輸入才會執行。 |
+| [`/reframe`](./skills/reframe/SKILL.md) | 你說不出自己在做的東西叫什麼，所以沒辦法清楚地跟 agent 要。它從你的檔案和你自己的描述開始。如果描述可能指不只一個問題，它會列出可能的兩三個問題，各附上能區分它們的跡象，並挑出最可能的那個。接著給你 8 到 12 個專業術語，依照「會改變你做出來的東西多少」排序，每個都對應到你描述中它所指的部分，以及一個它查證過連結的真實專案。它還會從 2 或 3 個用別的名字解決過同樣問題的相鄰領域借用術語，說明每個類比在哪裡不成立，然後用新的詞彙改寫你的描述。只有你親自輸入 `/reframe` 才會執行。 |
 | [`/how`](./skills/how/SKILL.md) | 想要一個子系統「怎麼運作」的導覽。 |
 | [`/why`](./skills/why/SKILL.md) | 想知道某個東西「為什麼」這樣做。它從紀錄而不是從程式碼找答案：引入這段程式、以及之後每次修改它的 commit 和 PR 討論；這條線索太少時，再去查其他來源。它會引用作者寫下的原話、標明哪些是自己的推論，並說清楚紀錄回答不了什麼。 |
 | [`/recall`](./skills/recall/SKILL.md) | 開始或回到某項工作時，想從你自己的聊天紀錄和共享紀錄重建最近的脈絡，整理成一份精簡的現況摘要。 |
@@ -153,7 +154,7 @@ Claude Code 安裝的是 pstack 的「自動產生副本」（包含這份 READM
 | [`/maintain-verification-skill`](./skills/maintain-verification-skill/SKILL.md) | 驗證技能的功能地圖已經跟 app 脫節。做一輪原始碼檢查加一次實際操作，最多產出一個經證實的修正 PR。 |
 | [`/create-formal-verification-skill`](./skills/create-formal-verification-skill/SKILL.md) | 測試碰不到會讓競態條件、重試、狀態機、解析器或不安全程式碼出錯的情況。用合適的工具驗證一個性質，並產生專案專用技能，在每次改動時重新檢查。 |
 | [`/maintain-formal-verification-skill`](./skills/maintain-formal-verification-skill/SKILL.md) | 形式驗證涵蓋的程式碼在上次檢查後改了。更新模型、測試框架或性質以符合程式碼，重跑，並判斷每個失敗是「驗證本身過時」還是「程式真的有 bug」。 |
-| [`/statechart`](./skills/statechart/SKILL.md) | 負責該行為的人需要「看到」它，而不是讀規格。它會檢查 TLA+ 模型，把使用者看到的狀態畫成 Mermaid 狀態圖，標出違反規則的狀態，並給出到達每個問題狀態的最短路徑。 |
+| [`/statechart`](./skills/statechart/SKILL.md) | 負責該行為或證明的人需要「看到」它，而不是讀規格。它會檢查 TLA+ 模型或 Lean 4 證明，畫成 Mermaid 圖，標出每個違反規則之處或未證明的缺口，並給出到達每一處的最短路徑。 |
 | [`/unslop`](./skills/unslop/SKILL.md) | 整理文字，去除 AI 腔。 |
 | [`/bro`](./skills/bro/SKILL.md) | 想把上一則訊息用白話、像朋友聊天一樣重講一遍，不要術語。 |
 | [`/technical-writing`](./skills/technical-writing/SKILL.md) | 分層的文件寫作標準（Diátaxis + Google 開發者風格 + 簡化技術英文 STE + Global English），適用於文件、RFC、README、PR 描述、commit 訊息。 |
