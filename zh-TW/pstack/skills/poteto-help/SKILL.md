@@ -70,6 +70,7 @@ pstack 是為 Cursor 打造的，但也能在 Claude Code 中安裝：先 `/plug
 | 嚴謹地做任何不簡單的任務 | [`/poteto-mode`](../poteto-mode/SKILL.md) |
 | 在開始前確認 agent 理解了他們的目標和問題 | [`/in-your-own-words`](../in-your-own-words/SKILL.md) |
 | 送出前把提示詞改寫得更深而不是更大：頂尖專業人士會加什麼、他們的原始材料和方法，以及一個外部檢查。它回傳提示詞，不做任務 | [`/sharpen`](../sharpen/SKILL.md) |
+| 學會描述自己在做的東西的專業用語（包括從相鄰領域借來的用語，每個引用來源都經過查證），並用這些詞改寫他們的描述 | [`/reframe`](../reframe/SKILL.md) |
 | 知道程式碼現在怎麼運作，或新程式碼該放在哪裡 | [`/how`](../how/SKILL.md) |
 | 知道程式碼為什麼長這樣，或某個數字從哪裡來 | [`/why`](../why/SKILL.md) |
 | 用白話理解一個改動或子系統 | [`/teach`](../teach/SKILL.md) |
@@ -91,7 +92,7 @@ pstack 是為 Cursor 打造的，但也能在 Claude Code 中安裝：先 `/plug
 | 讓驗證技能和它的功能地圖重新與 app 一致 | [`/maintain-verification-skill`](../maintain-verification-skill/SKILL.md) |
 | 形式驗證一個競態、不變條件或其他測試很少碰到的性質 | [`/create-formal-verification-skill`](../create-formal-verification-skill/SKILL.md) |
 | 在形式驗證涵蓋的程式碼改變後讓它重新一致，並了解某個失敗是偏移還是 bug | [`/maintain-formal-verification-skill`](../maintain-formal-verification-skill/SKILL.md) |
-| 用一張由 TLA+ 模型檢查過的圖，向 PM 或設計師呈現使用者看到的東西，以及到達每個違反規則之狀態的最短路徑 | [`/statechart`](../statechart/SKILL.md) |
+| 把 TLA+ 模型或 Lean 4 證明呈現為 Mermaid 圖，附上到達每個違反規則之處或未證明缺口的最短路徑 | [`/statechart`](../statechart/SKILL.md) |
 | 在回報或根據一個效能數字行動之前先檢驗它 | [`/benchmark-checklist`](../benchmark-checklist/SKILL.md) |
 | 執行一個大型或跨領域的改動，或一個離開後才回來審查的改動 | [`/figure-it-out`](../figure-it-out/SKILL.md) |
 | 在執行期間保留決策紀錄，並在之後審查它 | [`/show-me-your-work`](../show-me-your-work/SKILL.md) |
