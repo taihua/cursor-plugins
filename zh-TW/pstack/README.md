@@ -143,6 +143,7 @@ Claude Code 安裝的是 pstack 的「自動產生副本」（包含這份 READM
 | [`/setup-pstack`](./skills/setup-pstack/SKILL.md) | 想指定 pstack 在各個角色使用哪個模型。它會偵測你可用的模型並寫一份設定規則。 |
 | [`/reflect`](./skills/reflect/SKILL.md) | 一個長任務完成了，想把這次的做法整理成對技能的修改。 |
 | [`/correct`](./skills/correct/SKILL.md) | 你一直在糾正 agent 犯同樣的錯。它從歷史中找出錯誤類型，並在「最有效的層級」修掉每一類（先架構，再型別、lint 與 CI，再測試，文件最後），並維護一張「規則 ↔ 由什麼強制執行」的對照表。 |
+| [`/no-prose`](./skills/no-prose/SKILL.md) | 你想砍掉給 agent 讀的 markdown 裡的冗詞贅字。它盤點文件、規則與技能，把可以強制執行的說法換成程式碼、型別、lint 或測試，刪掉已經沒用的文字，再把剩下的文字中通不過盲測消融（blinded ablation）的部分刪掉。 |
 | [`/teach`](./skills/teach/SKILL.md) | 你想真正**理解**一個改動或子系統，而不是只看摘要。它會跑 how + why，再一張圖一張圖地編織成一份白話解釋。 |
 | [`/tdd`](./skills/tdd/SKILL.md) | 修 bug 時有便宜的本機測試路徑：先寫一個會失敗的測試，再修。 |
 | [`/benchmark-checklist`](./skills/benchmark-checklist/SKILL.md) | 你跑了效能測試、量到加速或退步。在你報告或採取行動前，先檢驗這個數字（瓶頸、調校、錯誤、重複執行、端到端的相關性）。 |
@@ -188,6 +189,7 @@ tdd：         /tdd 實作
 unslop：      可以把新的改動 unslop 並精簡一下嗎？
 reflect：     /reflect 這花太久了。把學到的東西記下來，下次別再重蹈覆轍。
 correct：     /correct
+no-prose：    /no-prose
 決策紀錄：    /show-me-your-work 保留一份決策紀錄，我回來時要審查。
 automate-me： /automate-me
 求助：        /poteto-help 我該用哪個技能來審查這個分支？

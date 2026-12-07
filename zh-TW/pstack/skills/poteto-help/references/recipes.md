@@ -9,6 +9,7 @@
 - `/poteto-mode 讀 <討論串>。用你自己的話、用白話複述根本問題。`
 - `/in-your-own-words <又長又亂的要求>`
 - `/sharpen <你正要送出的提示詞>`
+- `/reframe <用你自己的話描述你在做的東西>`
 - `/poteto-mode 調查為什麼 <症狀>。告訴我目前知道什麼、你用了哪些資料、以及你最可能的假設。先不要改任何程式碼。`
 - `用 /how 了解 <子系統>。然後用 /why 找出它最近為什麼壞掉。`
 - `/recall 我上週在 <主題> 上的工作，然後讀 <議題>。`
@@ -36,6 +37,7 @@
 ## 審查與出貨
 
 - `/interrogate 審查整個分支，但要抱持懷疑。先不要改任何東西。除非是真正的 bug 或退步，否則不要挑小毛病。` 也要讀 Dropped 清單。
+- `/no-prose <資料夾或 repo>` 稽核給 agent 讀的 markdown，把可強制執行的規則寫進程式碼和 lint，其餘用盲測消融刪減。
 - `/create-formal-verification-skill 證明 <性質> 在 <模組> 中成立，即使 <步驟> 交錯或重試。` 在那段程式碼合併或重構之後：`/maintain-formal-verification-skill`。
 - `/swarm 用每個套件自己的檢查腳本檢查 <資料夾> 底下所有套件。每個套件一個 worker，最後一份報告。`
 - `/poteto-mode 開 PR。小而有序的 commit，證據寫在描述裡。`

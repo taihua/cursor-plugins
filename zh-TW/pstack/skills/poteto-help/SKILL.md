@@ -100,6 +100,7 @@ pstack 是為 Cursor 打造的，但也能在 Claude Code 中安裝：先 `/plug
 | 把自己的工作習慣變成個人的 mode 技能 | [`/automate-me`](../automate-me/SKILL.md) |
 | 把一個完成的任務教會的東西變成技能修改 | [`/reflect`](../reflect/SKILL.md) |
 | 讓 agent 不再在這個 repo 重複犯同樣的錯 | [`/correct`](../correct/SKILL.md) |
+| 稽核給 agent 讀的文字，把可強制執行的規則換成程式碼與檢查，其餘用盲測消融刪減 | [`/no-prose`](../no-prose/SKILL.md) |
 | 做一個按鈕能透過 webhook 喚醒 Grok Bot 的頁面 | [`/make-bot-ui`](../make-bot-ui/SKILL.md) |
 | 在 pstack 中找到方向 | `/poteto-help` |
 
@@ -112,6 +113,7 @@ pstack 是為 Cursor 打造的，但也能在 Claude Code 中安裝：先 `/plug
 - `/interrogate` 審查 diff。`/blast-radius` 尋找 diff 以外的破壞，並證明讓改動安全的那個關鍵事實。
 - `/recall` 跨最近的聊天重建脈絡。`/ketchup` 只涵蓋這個聊天自從使用者上一則訊息之後的內容。接續某一個特定的聊天或分支是 Session pickup 劇本。
 - `/figure-it-out` 設計一次嚴謹的執行。Autonomous run 劇本把一個任務推到一個完成條件。
+- `/correct` 從 agent 反覆犯的錯出發，把修正寫進 repo。`/no-prose` 由上而下稽核既有的文件、規則與技能，刪掉通不過盲測消融的文字。
 
 不在 pstack 中的：
 
