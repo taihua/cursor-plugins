@@ -1,9 +1,9 @@
 {
 	"upstream": "https://github.com/cursor/plugins.git",
-	"translatedAt": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+	"translatedAt": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
 	"files": {
-		"README.md": "8447d807c64f80e90c39a68dbb12e0489dc43b86",
-		"pstack/README.md": "cbf5488cea9f3bfd850f9bee6afdfab6eb01ebba",
+		"README.md": "4e61bcf336b58efb4b6c317f167089ccaff54fc9",
+		"pstack/README.md": "487a3e1fcf1c1ff41b028d11dd6e94faa31e70e2",
 		"pstack/agents/comment-sicko.md": "14c2402f3d8c81b39d75747d6eb892f343e6a903",
 		"pstack/agents/poteto-agent.md": "801b01c36067cdfb8bed8bc256bf9307fd7e22b1",
 		"pstack/automations/benny/FOR_AGENTS.md": "04cb10f5a21dcc33e9c5238b13fb92049c15810b",
@@ -26,7 +26,7 @@
 		"pstack/docs/guide/06-verify-and-ship.md": "13d05372c84ca815eaedb213527cbeb3fb79342b",
 		"pstack/docs/guide/07-overnight.md": "3f9ee8bdde67b1baa302f85e2ff0b395c05de7cc",
 		"pstack/docs/guide/08-principles.md": "d2921500bb44643ac3f841fa03e19e0b3a240c8b",
-		"pstack/docs/guide/09-make-it-yours.md": "92ed39b6ebf9637e70052de035330a890c0d729a",
+		"pstack/docs/guide/09-make-it-yours.md": "b43de185adc5aa5bcd6f3d1ef04bd1755a7471c8",
 		"pstack/docs/guide/10-recipes-and-pitfalls.md": "3f339a80a99eac2b618f8deb30c3edfa8919432c",
 		"pstack/docs/guide/README.md": "17422b9921f1179b2a2b7137805267225ab271c2",
 		"pstack/docs/harness/claude-code.md": "2a59bc80edf61649b22e05cfd07a25bc7f997994",
@@ -52,9 +52,9 @@
 		"pstack/skills/maintain-verification-skill/SKILL.md": "a2680b91fead45a0b4963d8c367a854956bea59d",
 		"pstack/skills/make-bot-ui/SKILL.md": "446342ca35a46af771271e0cd901354a61997589",
 		"pstack/skills/no-comments/SKILL.md": "1789564454c627cb8d4ee8580822d7e368cef122",
-		"pstack/skills/poteto-help/SKILL.md": "f69ac355506926e2b6a5eeaf1515877be9c40a68",
+		"pstack/skills/poteto-help/SKILL.md": "62d7b73db5306800761025fd969cac52354ac6b6",
 		"pstack/skills/poteto-help/references/prompting.md": "6b72b2e6081fdb78a3261bd77cf7334596d1ee20",
-		"pstack/skills/poteto-help/references/recipes.md": "cc7a4e6828f5bfc3bcbf5954876358074718f45c",
+		"pstack/skills/poteto-help/references/recipes.md": "e2cebc3e0fb86c4b56c5590421b2398a614a67df",
 		"pstack/skills/poteto-mode/SKILL.md": "82a1941713eb18905b93f7c5b2004664f6722898",
 		"pstack/skills/poteto-mode/playbooks/authoring-a-skill.md": "8c5a55a44f5e95bba92f652da0ac87e941c49538",
 		"pstack/skills/poteto-mode/playbooks/autonomous-run.md": "853f9ecad2531610c4df1d8caf3621cb29240d6d",
@@ -62,7 +62,7 @@
 		"pstack/skills/poteto-mode/playbooks/autopilot-stack.md": "2cca41205ce59089b2a61f9691e0f46c572a0e04",
 		"pstack/skills/poteto-mode/playbooks/babysit.md": "0685ac21d6a88edbc77d53dd2e5576ea2e3e6f8a",
 		"pstack/skills/poteto-mode/playbooks/bug-fix.md": "0e9e734ed6e940a7ac512befb73f03bb7e6a150c",
-		"pstack/skills/poteto-mode/playbooks/eval.md": "5e5762500dec34b63219c9002161215fb45ec438",
+		"pstack/skills/poteto-mode/playbooks/eval.md": "89d25f58f342bdb36bff2d5921925463b30c22ae",
 		"pstack/skills/poteto-mode/playbooks/feature.md": "27d76a56eb074ed1d8910b289b318d1aa0b80c0a",
 		"pstack/skills/poteto-mode/playbooks/hillclimb.md": "dbcff8f923eab39976bb2e34b89b328d4385e825",
 		"pstack/skills/poteto-mode/playbooks/investigation.md": "854d56f69388e24d0d9262cb6b545e1484873ca1",
@@ -109,8 +109,8 @@
 		"pstack/skills/sharpen/SKILL.md": "2a03402b704012a626e9351b4db9c05cfd3afd20",
 		"pstack/skills/show-me-your-work/SKILL.md": "bf64d5de06efce56152c4a6030a084213c69b228",
 		"pstack/skills/show-me-your-work/references/decision-log-template.tsv": "db220376ecb8c582a6a4f6575a8f26469603a38d",
-		"pstack/skills/statechart/SKILL.md": "dbc7446a8221132d063f1b5d5df8b24817c03c61",
-		"pstack/skills/statechart/references/render.md": "aaa98d6cd913def0489a92fe5f80782a3d577e26",
+		"pstack/skills/statechart/SKILL.md": "700c456cc9d63e5dc29dcf25a9f1dfc4f9bccbd3",
+		"pstack/skills/statechart/references/render.md": "e7174ac7f68659caa1a0934010e4185d2f8af257",
 		"pstack/skills/swarm/SKILL.md": "cf1deb77e2c7b83f9bda0551430ea166bf062977",
 		"pstack/skills/tdd/SKILL.md": "ca6f24c963001d9d518db2936dfe3d12f29b4e94",
 		"pstack/skills/teach/SKILL.md": "6146b65c4543af52c2693e844fc0ac4e4c010fae",
@@ -118,6 +118,7 @@
 		"pstack/skills/typescript-best-practices/SKILL.md": "e1e5aa7c97ed39c425d60d933a96424a3f14539e",
 		"pstack/skills/typescript-best-practices/references/patterns.md": "f8dd99b63ecb469a090b8fa0a7e235d3239cb9ec",
 		"pstack/skills/unslop/SKILL.md": "583fe48499c8f8f71bd2deef4228d1f0129c03c7",
-		"pstack/skills/why/SKILL.md": "99397830ddc11c8d7118272a4a3b2e59c8803891"
+		"pstack/skills/why/SKILL.md": "99397830ddc11c8d7118272a4a3b2e59c8803891",
+		"pstack/skills/no-prose/SKILL.md": "fb8360ac759260d643a7e66bfb97d9ed2b7d07b4"
 	}
 }

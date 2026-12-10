@@ -25,7 +25,7 @@
 | [`pstack/README.md`](./pstack/README.md) | pstack 介紹 |
 | [`pstack/docs/guide/`](./pstack/docs/guide/README.md) | 新手指南 10 頁 |
 | [`pstack/skills/poteto-mode/`](./pstack/skills/poteto-mode/SKILL.md) | 主技能，加上 22 個[劇本](./pstack/skills/poteto-mode/playbooks/) |
-| [`pstack/skills/`](./pstack/skills/) | 全部 59 個技能（35 個指令技能 + 24 條原則），含各自的參考檔 |
+| [`pstack/skills/`](./pstack/skills/) | 全部 60 個技能（36 個指令技能 + 24 條原則），含各自的參考檔 |
 | [`pstack/agents/`](./pstack/agents/) | `poteto-agent` 和 Comment Sicko 兩個子代理 |
 | [`pstack/automations/benny/`](./pstack/automations/benny/README.md) | benny 自動化套件（Slack 問題回報的分類與修正） |
 | [`pstack/docs/harness/claude-code.md`](./pstack/docs/harness/claude-code.md) | 在 Claude Code 中使用 pstack 的對照表 |
@@ -84,16 +84,20 @@ Plugin（外掛）是一包可以裝進 Cursor（或 Claude Code）的擴充功�
 |:--|:--|
 | Google 系列 | Gmail（郵件）、Google Drive（雲端硬碟）、Google Calendar（行事曆）、Google Docs（文件）、Google Sheets（試算表）、Google Slides（簡報）、Google Ads（廣告）、Google Analytics（網站分析）、Google Search Console（搜尋成效）、Google Cloud BigQuery（資料倉儲查詢） |
 | 微軟系列 | Teams、SharePoint、Power BI、Dynamics 365 Business Central |
-| 開發與測試 | GitHub、Playwright（真實瀏覽器操作與測試）、Statsig（功能開關與實驗）、Tailscale（私有網路）、ServiceNow、Vanta（法遵）、Runta（agent 執行環境）、CreateOS（部署平台）、Sabre Developer Hub（旅遊 API 文件） |
-| 業務與 CRM | Salesforce、HubSpot、Attio、Zoho CRM、Zoho Desk、HighLevel、Gong、Outreach、Amplemarket、Clay、Hunter、Close、Item、Front（共用收件匣）、folk（人脈與交易管理）、Jobber（現場服務業的客戶、報價與工單） |
-| 行銷與廣告 | Klaviyo、Customer.io、MailerLite、Brevo、Semrush、Ahrefs、Similarweb、Profound、Meltwater、Meta Ads、X Ads、TikTok for Business、Mixpanel（產品分析）、Metricool（社群經營） |
+| 開發與測試 | GitHub、Playwright（真實瀏覽器操作與測試）、Statsig（功能開關與實驗）、Tailscale（私有網路）、ServiceNow、Vanta（法遵）、Runta（agent 執行環境）、CreateOS（部署平台）、Sabre Developer Hub（旅遊 API 文件）、Expo（React Native 行動 app 開發與部署）、Redocly（API 文件與 lint）、Vonage（API 開發文件）、Stack Overflow（公司內部問答）、Axiom（日誌、指標與追蹤）、Shipbook（app 錯誤與日誌）、Phare（服務監控與狀態頁）、ContextQA（測試案例）、MailSlurp（測試 email 與簡訊）、Keboola（資料專案與 SQL 轉換）、IPinfo（IP 位置查詢）、Pinata（檔案儲存）、Artificial Analysis（AI 模型與供應商評比）、Wolfram（Wolfram\|Alpha 計算與 Wolfram 語言） |
+| 業務與 CRM | Salesforce、HubSpot、Attio、Zoho CRM、Zoho Desk、HighLevel、Gong、Outreach、Amplemarket、Clay、Hunter、Close、Item、Front（共用收件匣）、folk（人脈與交易管理）、Ploid（人物搜尋與研究）、RocketReach（人脈與聯絡資訊）、Tomba（B2B email 查找與驗證）、Evaboot（LinkedIn Sales Navigator 名單匯出）、Leadspicker（B2B 潛在客戶與開發信草稿）、lemlist（多管道開發信活動）、LinqSender（LinkedIn 開發活動）、DealMachine（不動產潛在客戶）、Canny（客戶需求回饋）、Gleap（客服工單與 CRM）、InsertChat（AI 接待員與聊天機器人紀錄）、Convirza（通話追蹤與分析） |
+| 行銷與廣告 | Klaviyo、Customer.io、MailerLite、Brevo、Semrush、Ahrefs、Similarweb、Profound、Meltwater、Meta Ads、X Ads、TikTok for Business、Mixpanel（產品分析）、Metricool（社群經營）、Publer（社群貼文排程與分析）、Buzzfy（Instagram 經營）、ShortsIntel（短影音與廣告研究）、Windsor.ai、AdPlug、PaidSync.ai、Jepto（跨平台廣告與網站數據）、Quantum Metric（數位體驗分析）、Emailit（email 寄送與活動） |
 | 人資與招募 | Ashby、Workable、Juicebox、Upwork、Workday、Rippling、Gusto |
-| 會議與筆記 | Zoom、Fireflies、Otter.ai、Fathom、Circleback、Craft、Mem、Readwise、Coda、Guru（知識庫） |
-| 專案與任務 | Todoist、Smartsheet、Wrike、Calendly、Lark、Lark Base、Feishu（飛書） |
-| 表單與文件簽署 | Typeform、Jotform、Docusign |
-| 財務與會計 | Intuit QuickBooks、Xero、Zoho Books、NetSuite、SAP S/4HANA Cloud、Rillet、Brex、Navan、Square、PayPal、Expensify、Finance、Finary、OnePay、FreshBooks（發票、記帳與工時）、Campfire（財報、總帳與結帳進度） |
-| 投資與券商 | Robinhood、Coinbase、eToro、Interactive Brokers、Webull、Questrade、S&P Global、PitchBook、Daloopa、FactSet、Fiscal.ai、X Money |
-| 其他 | X（推特）、WhatsApp Business、RingCentral Phone / Chat、Shopify、Gopuff、GoDaddy、Gamma（生成簡報）、Excalidraw（手繪圖表）、Stable（郵件掃描）、Databricks Genie、Squarespace（網站與網域）、Redo（電商退貨）、Hospitable（短租管理）、Engine（訂飯店）、Uber Courier（寄送包裹）、Easyship（跨 550 多家物流比價、出貨與追蹤）、Tesla（車輛與能源）、Eight Sleep（智慧床墊）、Strava（運動紀錄）、FitMetrics（健身教練）、HQ（公司知識庫）、LMTY（競品情報） |
+| 會議與筆記 | Zoom、Fireflies、Otter.ai、Fathom、Circleback、Craft、Mem、Readwise、Coda、Guru（知識庫）、Webex（Cisco 會議與訊息）、Tactiq（會議摘要與逐字稿）、Grain（會議錄影與逐字稿）、Italic（語音筆記）、Raindrop.io（書籤） |
+| 專案與任務 | Todoist、Smartsheet、Wrike、Calendly、Lark、Lark Base、Feishu（飛書）、Taskade（專案、任務與 AI agent）、Process Street（工作流程） |
+| 表單與文件簽署 | Typeform、Jotform、Docusign、Paperform（可收款、預約與簽名的表單）、Formaloo（表單與資料 app）、easyPDF（PDF 編輯與轉檔）、The Drive AI（跨雲端硬碟整理檔案） |
+| 財務與會計 | Intuit QuickBooks、Xero、Zoho Books、NetSuite、SAP S/4HANA Cloud、Rillet、Brex、Navan、Square、PayPal、Expensify、Finance、Finary、OnePay、FreshBooks（發票、記帳與工時）、Campfire（財報、總帳與結帳進度）、BILL（應付帳單與收款）、Ambrook（交易、發票與財報）、FacturaDirecta（西班牙的發票與會計）、Oobit（一次性虛擬卡付款） |
+| 投資與券商 | Robinhood、Coinbase、eToro、Interactive Brokers、Webull、Questrade、S&P Global、PitchBook、Daloopa、FactSet、Fiscal.ai、X Money、Scalable Capital（投資組合與下單）、Fair Value Calculator（股票合理價值與篩選） |
+| 加密貨幣與區塊鏈 | Binance（市場行情）、Glassnode（鏈上數據）、Alchemy（多鏈區塊鏈資料）、Morpho（DeFi 金庫與市場資料，只準備交易不簽署） |
+| AI 生成媒體 | Artlist（圖片、影片、音樂與配音生成）、Magic Hour、PixVerse、Pollo AI、Creative Claw（圖片與影片生成編輯）、Tolstoy（電商商品影像）、Submagic（影片字幕與短片剪輯）、Dadan（錄影與影片翻譯）、Fish Audio（語音合成與複製）、AssemblyAI（語音轉文字）、Phrase（翻譯與術語管理）、Templated（用範本產生圖片、PDF 與影片） |
+| 旅遊與購物 | ShopBack（返現購物）、Capital One Shopping（購物回饋與優惠碼，僅限美國）、Newegg（電腦硬體優惠）、Wego（機票與飯店比價）、eSky（旅行社資訊）、Luxury Escapes（精選飯店優惠）、SeatGeek（演出與賽事票券）、Apero（魁北克餐廳訂位）、Airtasker（外包任務平台） |
+| 通訊與簡訊 | Plivo（簡訊、WhatsApp 與電話）、Signal House（企業簡訊與 10DLC 註冊） |
+| 其他 | X（推特）、WhatsApp Business、RingCentral Phone / Chat、Shopify、Gopuff、GoDaddy、Gamma（生成簡報）、Excalidraw（手繪圖表）、Stable（郵件掃描）、Databricks Genie、Squarespace（網站與網域）、Redo（電商退貨）、Hospitable（短租管理）、Engine（訂飯店）、Uber Courier（寄送包裹）、Easyship（跨 550 多家物流比價、出貨與追蹤）、Tesla（車輛與能源）、Eight Sleep（智慧床墊）、Orion Sleep（智慧床溫控）、Strava（運動紀錄）、FitMetrics（健身教練）、HQ（公司知識庫）、LMTY（競品情報）、Reddit（貼文與社群搜尋）、DEWA（杜拜水電局新聞）、Deliverect（餐廳訂單與菜單）、Subbly（訂閱制電商）、Zarla（架站）、RedirHub（網域轉址、短網址與 QR code） |
 
 完整英文清單與原始描述見根目錄的 [README.md](../README.md)。
 
