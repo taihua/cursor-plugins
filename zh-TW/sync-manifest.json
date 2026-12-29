@@ -1,8 +1,8 @@
 {
 	"upstream": "https://github.com/cursor/plugins.git",
-	"translatedAt": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
+	"translatedAt": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
 	"files": {
-		"README.md": "8a7e866ebdc4b2174474a499402085daaab82040",
+		"README.md": "0407ef4c6cabbd3d11f3586b40d7219e7f5927d2",
 		"pstack/README.md": "487a3e1fcf1c1ff41b028d11dd6e94faa31e70e2",
 		"pstack/agents/comment-sicko.md": "14c2402f3d8c81b39d75747d6eb892f343e6a903",
 		"pstack/agents/poteto-agent.md": "801b01c36067cdfb8bed8bc256bf9307fd7e22b1",
